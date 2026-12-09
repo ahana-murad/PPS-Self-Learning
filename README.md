@@ -3,7 +3,7 @@ PPS-Self-Learning Assignment
 
 ##STUDENT DETAIL
 
--- Name:Ahana Firoj Murad
+- Name:Ahana Firoj Murad
 -- Roll Number/PRN:36
 -- Course: Programming Through Problem solving
 -- Academic Year: 2026-2027
