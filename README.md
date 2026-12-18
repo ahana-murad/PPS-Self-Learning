@@ -14,5 +14,5 @@ PPS-Self-Learning Assignment
 - assignment1b.c - Logical Error Correction
 - assignment1c.c - Infinite Loop Correction
 - assignment2.c - File writing and reading
-- assugnment3.c - Three student records
+- assignment3.c - Three student records
 - assignment5.c - Commented program
